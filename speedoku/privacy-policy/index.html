@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Privacy Policy - Speedoku</title>
-    <meta name="description" content="Privacy Policy for Speedoku, a competitive multiplayer Sudoku mobile game by Amatera LLC.">
+    <meta name="description" content="What information the sudoku game Speedoku collects, why, who receives it, and how to delete it.">
     <meta name="robots" content="noindex, nofollow">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -129,7 +129,7 @@
             color: var(--primary);
             font-weight: 600;
         }
-        .data-table td { color: var(--text-muted); }
+        .data-table td { color: var(--text-muted); vertical-align: top; }
         .summary-table {
             background: rgba(255, 255, 255, 0.03);
             border-radius: 12px;
@@ -152,8 +152,11 @@
         @media (max-width: 768px) {
             .policy-header h1 { font-size: 1.8rem; }
             .policy-content h2 { font-size: 1.3rem; }
-            .data-table { font-size: 0.8rem; }
-            .data-table th, .data-table td { padding: 8px 10px; }
+            .data-table { font-size: 0.9rem; }
+            .data-table, .data-table tbody, .data-table tr, .data-table td { display: block; }
+            .data-table thead { display: none; }
+            .data-table tr { padding: 12px 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.1); }
+            .data-table td { padding: 2px 0; border: none; }
         }
     </style>
 </head>
@@ -174,328 +177,166 @@
     <main id="main-content" class="container">
         <div class="policy-header">
             <h1>Privacy Policy for Speedoku</h1>
-            <p class="dates"><strong>Last Updated:</strong> January 21, 2026<br><strong>Effective Date:</strong> January 21, 2026</p>
+            <p class="dates"><strong>Last Updated:</strong> December 31, 2026</p>
         </div>
 
         <div class="policy-content">
             <h2>Introduction</h2>
-            <p>Welcome to Speedoku ("we," "our," or "us"). This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our mobile application Speedoku (the "App"), available on iOS and Android platforms.</p>
-            <p>Please read this Privacy Policy carefully. By using the App, you agree to the collection and use of information in accordance with this policy.</p>
+            <p>This policy explains what information the mobile game Speedoku (the "App", for iOS and Android) collects, why, who receives it, and what you can do about it. "We" and "us" means Amatera, the maker of the App.</p>
+            <p>The short version: you can play without an account. We store your progress so that you do not lose it. The App shows ads from Google, and one purchase removes them. You can delete your account and its data inside the App at any time.</p>
 
             <hr>
 
             <h2>Information We Collect</h2>
-
-            <h3>Information You Provide</h3>
-            <p><strong>Account Information</strong></p>
+            <h3>Your account</h3>
             <ul>
-                <li><strong>Anonymous Play:</strong> You can use Speedoku without creating an account. We generate an anonymous identifier to save your progress.</li>
-                <li><strong>Social Sign-In:</strong> If you choose to sign in with Google or Apple, we receive your name, email address, and profile photo from these services.</li>
-                <li><strong>Profile Information:</strong> Display name and username you choose to set in the App.</li>
+                <li><strong>Guest play:</strong> you do not need an account. When you do something online for the first time, such as a duel or adding a friend, the App creates a random identifier for you.</li>
+                <li><strong>Game Center and Google Play Games:</strong> if you are signed in to one of them on your phone, the App signs you in with the same player. We receive your player identifier there and your player name, so that your progress comes back on a new phone. If you do not want this, sign out of Game Center or Play Games in the settings of your phone.</li>
+                <li><strong>Google or Apple sign-in (optional):</strong> we receive your name, your email address and, from Google, your profile photo. With Apple you can hide your email address.</li>
+                <li><strong>Profile:</strong> the display name and username you choose.</li>
             </ul>
-
-            <p><strong>Social Features</strong></p>
+            <h3>Your games</h3>
             <ul>
-                <li>Friend requests and connections you initiate</li>
-                <li>Game invitations you send to other players</li>
-                <li>Your public leaderboard entries (username and scores)</li>
+                <li>Finished games, times, scores, mistakes and hints used</li>
+                <li>Levels and stars on the road, daily sudoku results, streaks, trophies, experience points and duel rating</li>
+                <li>Online duels and group games: the moves you make with their times, your progress during the game and the result</li>
+                <li>Friends, friend requests, invitations and the score between you and your rivals</li>
             </ul>
-
-            <h3>Information Collected Automatically</h3>
-            <p><strong>Gameplay Data</strong></p>
+            <h3>Technical information</h3>
             <ul>
-                <li>Puzzle statistics: games played, completed, and abandoned</li>
-                <li>Performance metrics: scores, completion times, mistakes, hints used</li>
-                <li>Achievement progress and unlocks</li>
-                <li>Daily challenge participation and streaks</li>
-                <li>Multiplayer match history and results</li>
-            </ul>
-
-            <p><strong>Technical Information</strong></p>
-            <ul>
-                <li>Device type and operating system version</li>
-                <li>App version</li>
+                <li>Device model, operating system, App version and language</li>
                 <li>Crash reports and error logs</li>
-                <li>Online/offline status for multiplayer features</li>
-                <li>General usage analytics</li>
+                <li>How the App is used, for example which screens are opened and which games are started</li>
+                <li>Whether you are online, for multiplayer</li>
+                <li>A notification token, if you allow notifications</li>
             </ul>
-
-            <h3>Information Stored Locally</h3>
-            <p>The App stores the following data on your device:</p>
-            <ul>
-                <li>Saved games and puzzle progress</li>
-                <li>Game settings and preferences</li>
-                <li>Cached account information for quick sign-in</li>
-                <li>Offline statistics (synced to cloud when online)</li>
-            </ul>
+            <h3>When you write to us</h3>
+            <p>A bug report sent from the App contains your text, your player identifier, the device model, the system version and the App version. The contact form on our website sends your email address and message to us through the service FormSubmit.</p>
+            <h3>Stored on your device</h3>
+            <p>Your saved games, results and settings are stored on your device first and are copied to our server when you are online.</p>
 
             <hr>
 
             <h2>How We Use Your Information</h2>
-            <p>We use collected information to:</p>
             <ul>
-                <li><strong>Provide Core Features:</strong> Save your game progress, track statistics, and enable multiplayer functionality</li>
-                <li><strong>Enable Social Features:</strong> Connect you with friends, display leaderboards, and facilitate game invitations</li>
-                <li><strong>Improve the App:</strong> Analyze usage patterns, fix bugs, and enhance user experience</li>
-                <li><strong>Sync Data:</strong> Back up your progress to the cloud so you can access it across devices</li>
-                <li><strong>Maintain Security:</strong> Detect and prevent fraud, abuse, or unauthorized access</li>
+                <li>To run the game: save progress, find opponents, compare results, show leaderboards</li>
+                <li>To connect you with friends and send the notifications you allowed</li>
+                <li>To keep results fair and prevent abuse</li>
+                <li>To find and fix errors and improve the App</li>
+                <li>To show ads, which pay for the free game</li>
             </ul>
 
             <hr>
 
-            <h2>Data Sharing and Disclosure</h2>
+            <h2>Advertising</h2>
+            <p>The App shows ads from Google AdMob: banners on some screens, and sometimes a full-screen ad after a solo game. There are no banners on a board you are playing. You can also choose to watch a video for a reward, such as a hint.</p>
+            <p>To choose, show and measure ads and to prevent fraud, Google may collect:</p>
+            <ul>
+                <li>Your IP address, from which a general location can be estimated</li>
+                <li>Device information and identifiers. On Android this includes the advertising ID</li>
+                <li>Which ads you saw and tapped, and how the App performed</li>
+            </ul>
+            <p>Google may use this information for personalized ads where the law and your choices allow it. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>.</p>
+            <p>This section describes version 2.0 and later. Earlier versions show banners only, also during a game, and ask Google for ads that are not personalized.</p>
+            <h3>Your choices about ads</h3>
+            <ul>
+                <li><strong>European Economic Area, United Kingdom and Switzerland:</strong> the App asks for your consent before it shows ads. You can change your answer later in Settings, under "Ad privacy".</li>
+                <li><strong>Android:</strong> you can delete or reset the advertising ID in the settings of your phone.</li>
+                <li><strong>iPhone:</strong> the App does not ask to track you and does not read Apple's advertising identifier.</li>
+                <li><strong>Remove ads:</strong> after this one-time purchase, the only ads left are the videos you choose to watch for a reward.</li>
+            </ul>
 
-            <h3>Third-Party Service Providers</h3>
-            <p>We use the following third-party services:</p>
+            <hr>
 
+            <h2>Purchases</h2>
+            <p>"Remove ads" is sold and billed by Apple or Google. We never see your card or bank details. The App only learns from the store whether you own the purchase, so that it can switch the ads off and restore the purchase on a new device.</p>
+
+            <hr>
+
+            <h2>Notifications</h2>
+            <p>If you allow notifications, the App can remind you of the daily sudoku and your streak, and tell you about invitations and duels. For messages from our server we store a token for your device with its platform and language. You can turn notifications off in the App or in the settings of your phone.</p>
+
+            <hr>
+
+            <h2>Who Receives Information</h2>
+            <p>We do not sell your personal information for money. These services process it for the App:</p>
             <div class="summary-table">
                 <table class="data-table">
-                    <thead>
-                        <tr>
-                            <th>Service</th>
-                            <th>Purpose</th>
-                            <th>Data Shared</th>
-                        </tr>
-                    </thead>
+                    <thead><tr><th>Service</th><th>What for</th><th>Information</th></tr></thead>
                     <tbody>
-                        <tr>
-                            <td><strong>Firebase Authentication</strong></td>
-                            <td>User sign-in</td>
-                            <td>Account credentials</td>
-                        </tr>
-                        <tr>
-                            <td><strong>Firebase Firestore</strong></td>
-                            <td>Cloud data storage</td>
-                            <td>Profile, stats, social data</td>
-                        </tr>
-                        <tr>
-                            <td><strong>Firebase Realtime Database</strong></td>
-                            <td>Multiplayer sync</td>
-                            <td>Game room data, presence</td>
-                        </tr>
-                        <tr>
-                            <td><strong>Firebase Analytics</strong></td>
-                            <td>Usage analytics</td>
-                            <td>Anonymous usage events</td>
-                        </tr>
-                        <tr>
-                            <td><strong>Firebase Crashlytics</strong></td>
-                            <td>Crash reporting</td>
-                            <td>Error logs, device info</td>
-                        </tr>
-                        <tr>
-                            <td><strong>Google Sign-In</strong></td>
-                            <td>Authentication</td>
-                            <td>Name, email, photo</td>
-                        </tr>
-                        <tr>
-                            <td><strong>Apple Sign-In</strong></td>
-                            <td>Authentication</td>
-                            <td>Name, email</td>
-                        </tr>
+                        <tr><td><strong>Firebase Authentication</strong> (Google)</td><td>Guest play and sign-in</td><td>Player identifier, Game Center or Play Games player identifier, email address, name, photo</td></tr>
+                        <tr><td><strong>Cloud Firestore, Realtime Database, Cloud Functions</strong> (Google)</td><td>Saving progress, online games, leaderboards</td><td>Profile, games, friends, online status</td></tr>
+                        <tr><td><strong>Firebase Analytics</strong> (Google)</td><td>Understanding how the App is used</td><td>Usage events, device information, app and device identifiers</td></tr>
+                        <tr><td><strong>Firebase Crashlytics</strong> (Google)</td><td>Finding errors</td><td>Crash reports, device information</td></tr>
+                        <tr><td><strong>Firebase Cloud Messaging</strong> (Google)</td><td>Notifications</td><td>Notification token</td></tr>
+                        <tr><td><strong>Firebase App Check and Remote Config</strong> (Google)</td><td>Protection against misuse, settings of the App</td><td>Technical information about the App and device</td></tr>
+                        <tr><td><strong>Google AdMob</strong></td><td>Ads and consent</td><td>See "Advertising"</td></tr>
+                        <tr><td><strong>Sign in with Google, Sign in with Apple</strong></td><td>Sign-in, if you choose it</td><td>Name, email address, photo (Google only)</td></tr>
+                        <tr><td><strong>App Store, Google Play</strong></td><td>Payment for "Remove ads"</td><td>Handled by Apple or Google</td></tr>
+                        <tr><td><strong>Game Center, Google Play Games</strong></td><td>Signing in, achievements and leaderboards there, if you are signed in to them</td><td>Player identifier, achievements and results</td></tr>
+                        <tr><td><strong>FormSubmit</strong></td><td>The contact form on our website</td><td>Email address and message</td></tr>
                     </tbody>
                 </table>
             </div>
-
-            <p>These services are operated by Google LLC and Apple Inc. and are subject to their respective privacy policies.</p>
-
-            <h3>Public Information</h3>
-            <p>The following information may be visible to other users:</p>
+            <p>The privacy policies of these companies also apply: <a href="https://policies.google.com/privacy">Google</a>, <a href="https://www.apple.com/legal/privacy/">Apple</a>.</p>
+            <p>We may also disclose information if the law requires it, or to protect our rights or the safety of others.</p>
+            <h3>What other players can see</h3>
             <ul>
-                <li>Your display name and username</li>
-                <li>Your profile photo (if set)</li>
-                <li>Your online/offline status (to friends only)</li>
-                <li>Your leaderboard rankings and scores</li>
-            </ul>
-
-            <h3>Legal Requirements</h3>
-            <p>We may disclose information if required by law, court order, or governmental request, or to protect our rights, safety, or property.</p>
-
-            <hr>
-
-            <h2>Data Storage and Security</h2>
-
-            <h3>Where We Store Data</h3>
-            <ul>
-                <li><strong>Cloud Data:</strong> Stored on Google Cloud Platform (Firebase) servers</li>
-                <li><strong>Local Data:</strong> Stored on your device using encrypted SQLite database</li>
-            </ul>
-
-            <h3>Security Measures</h3>
-            <p>We implement appropriate technical and organizational measures to protect your data, including:</p>
-            <ul>
-                <li>Encrypted data transmission (HTTPS/TLS)</li>
-                <li>Firebase App Check to verify authentic app requests</li>
-                <li>Firebase Security Rules to restrict data access</li>
-                <li>Anonymous identifiers for non-authenticated users</li>
+                <li>Your display name, username, profile photo and level</li>
+                <li>Your results on leaderboards</li>
+                <li>Your name, progress and result in online games</li>
+                <li>Whether you are online, and your name and rating while you look for an opponent</li>
+                <li><strong>Your recorded duels:</strong> when nobody is online, another player may race the time of a duel you finished earlier. They see your name.</li>
             </ul>
 
             <hr>
 
-            <h2>Data Retention</h2>
-            <ul>
-                <li><strong>Account Data:</strong> Retained as long as your account is active</li>
-                <li><strong>Gameplay Statistics:</strong> Retained indefinitely to maintain your progress</li>
-                <li><strong>Multiplayer Room Data:</strong> Deleted after match completion (typically within 24 hours)</li>
-                <li><strong>Crash Reports:</strong> Retained for 90 days for debugging purposes</li>
-            </ul>
-
-            <h3>Account Deletion</h3>
-            <p>You may request deletion of your account and associated data by contacting us at <a href="mailto:contact@amatera.dev">contact@amatera.dev</a>. Upon deletion:</p>
-            <ul>
-                <li>Your profile and cloud-stored data will be permanently removed</li>
-                <li>Leaderboard entries will be anonymized</li>
-                <li>Local data must be deleted by uninstalling the App</li>
-            </ul>
+            <h2>Storage and Security</h2>
+            <p>Data on our server is stored with Google Firebase. It is encrypted on its way there, and access rules limit who can read and change it. Your information may be processed in countries other than your own, including the United States. Google uses the standard contractual clauses of the European Commission, or other recognized safeguards, for such transfers.</p>
 
             <hr>
 
-            <h2>Your Rights and Choices</h2>
-
-            <h3>Your Rights</h3>
-            <p>Depending on your location, you may have the right to:</p>
+            <h2>How Long We Keep Information</h2>
             <ul>
-                <li><strong>Access:</strong> Request a copy of your personal data</li>
-                <li><strong>Correction:</strong> Update inaccurate information</li>
-                <li><strong>Deletion:</strong> Request deletion of your data</li>
-                <li><strong>Portability:</strong> Receive your data in a portable format</li>
-                <li><strong>Opt-Out:</strong> Disable optional data collection</li>
+                <li><strong>Account, progress and results:</strong> until you delete your account</li>
+                <li><strong>Rooms of online games:</strong> about a week after the last activity in the room</li>
+                <li><strong>Crash reports:</strong> 90 days</li>
+                <li><strong>Usage events linked to a device:</strong> up to 14 months</li>
+                <li><strong>Data on your device:</strong> until you remove the App</li>
             </ul>
-
-            <h3>How to Exercise Your Rights</h3>
-            <ul>
-                <li><strong>Profile Data:</strong> Edit directly in App Settings</li>
-                <li><strong>Account Deletion:</strong> Contact <a href="mailto:contact@amatera.dev">contact@amatera.dev</a></li>
-                <li><strong>Data Export:</strong> Contact <a href="mailto:contact@amatera.dev">contact@amatera.dev</a></li>
-            </ul>
-
-            <h3>Managing Permissions</h3>
-            <p>You can control certain data collection:</p>
-            <ul>
-                <li><strong>Anonymous Play:</strong> Use the App without signing in</li>
-                <li><strong>Social Features:</strong> Optional—don't add friends to avoid social data collection</li>
-                <li><strong>Leaderboards:</strong> Don't submit scores to avoid public display</li>
-            </ul>
+            <h3>Deleting your account</h3>
+            <p>In the App, open your profile and choose "Delete Account". This removes your sign-in, profile, progress, results, leaderboard entries, friends, duels and recorded games from our server. A bug report you sent stays, but is no longer linked to you. If you cannot open the App, use the <a href="https://speedoku.amatera.dev/account-deletion/">deletion form</a> or write to <a href="mailto:contact@amatera.dev">contact@amatera.dev</a>.</p>
 
             <hr>
 
-            <h2>Children's Privacy</h2>
-            <p>Speedoku is designed to be suitable for players of all ages. We do not knowingly collect personal information from children under 13 (or applicable age in your jurisdiction) beyond what is necessary to provide the game functionality.</p>
-            <p><strong>For Parents and Guardians:</strong></p>
+            <h2>Your Rights</h2>
+            <p>Depending on where you live, you can ask us for a copy of your information, have it corrected, deleted or handed over in a portable format, object to its use, and withdraw a consent you gave. Write to <a href="mailto:contact@amatera.dev">contact@amatera.dev</a>. We will not treat you worse for using your rights.</p>
+            <h3>European Economic Area, United Kingdom and Switzerland</h3>
+            <p>We rely on these legal bases:</p>
             <ul>
-                <li>Children can play anonymously without providing personal information</li>
-                <li>Social features (friends, invitations) require profile setup</li>
-                <li>No advertising or in-app purchases collect additional data</li>
+                <li><strong>Contract:</strong> running the game, your account, online play and purchases</li>
+                <li><strong>Legitimate interests:</strong> security, fair results, fixing errors and improving the App</li>
+                <li><strong>Consent:</strong> ads, as chosen in the consent message, and notifications</li>
             </ul>
-            <p>If you believe we have collected information from a child inappropriately, please contact us at <a href="mailto:contact@amatera.dev">contact@amatera.dev</a>.</p>
+            <p>You can also complain to the data protection authority of your country.</p>
+            <h3>California</h3>
+            <p>You have the right to know, correct and delete your personal information. We do not sell it for money. Personalized ads can count as "sharing" under California law. You can limit this by deleting the advertising ID on Android or by removing the ads.</p>
 
             <hr>
 
-            <h2>International Data Transfers</h2>
-            <p>Your information may be transferred to and processed in countries other than your own, including the United States where Google Cloud servers are located. We ensure appropriate safeguards are in place for such transfers.</p>
+            <h2>Children</h2>
+            <p>The App is meant for players aged 13 and over. We do not knowingly collect personal information from children under 13, or under the higher age that applies in your country. If you believe that a child has given us personal information, write to <a href="mailto:contact@amatera.dev">contact@amatera.dev</a> and we will delete it.</p>
 
             <hr>
 
-            <h2>California Privacy Rights (CCPA)</h2>
-            <p>California residents have additional rights:</p>
-            <ul>
-                <li><strong>Right to Know:</strong> What personal information we collect and how it's used</li>
-                <li><strong>Right to Delete:</strong> Request deletion of personal information</li>
-                <li><strong>Right to Opt-Out:</strong> We do not sell personal information</li>
-                <li><strong>Non-Discrimination:</strong> We won't discriminate against you for exercising rights</li>
-            </ul>
+            <h2>Changes to This Policy</h2>
+            <p>When this policy changes, we publish the new version on this page and change the date at the top.</p>
 
             <hr>
 
-            <h2>European Privacy Rights (GDPR)</h2>
-            <p>If you are in the European Economic Area, you have rights under GDPR including:</p>
-            <ul>
-                <li>Access, rectification, and erasure of data</li>
-                <li>Data portability</li>
-                <li>Objection to processing</li>
-                <li>Withdrawal of consent</li>
-                <li>Filing complaints with supervisory authorities</li>
-            </ul>
-            <p><strong>Legal Basis for Processing:</strong></p>
-            <ul>
-                <li><strong>Contract:</strong> To provide the App and its features</li>
-                <li><strong>Legitimate Interest:</strong> To improve and secure the App</li>
-                <li><strong>Consent:</strong> For optional features like social sign-in</li>
-            </ul>
-
-            <hr>
-
-            <h2>Changes to This Privacy Policy</h2>
-            <p>We may update this Privacy Policy from time to time. We will notify you of any changes by:</p>
-            <ul>
-                <li>Posting the new Privacy Policy in the App</li>
-                <li>Updating the "Last Updated" date</li>
-            </ul>
-            <p>Your continued use of the App after changes constitutes acceptance of the updated policy.</p>
-
-            <hr>
-
-            <h2>Contact Us</h2>
-            <p>If you have questions or concerns about this Privacy Policy or our data practices, please contact us:</p>
+            <h2>Contact</h2>
             <p><strong>Email:</strong> <a href="mailto:contact@amatera.dev">contact@amatera.dev</a><br>
             <strong>Website:</strong> <a href="https://amatera.dev">https://amatera.dev</a></p>
-
-            <hr>
-
-            <h2>Summary Table</h2>
-            <div class="summary-table">
-                <table class="data-table">
-                    <thead>
-                        <tr>
-                            <th>What We Collect</th>
-                            <th>Why</th>
-                            <th>Your Control</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td>Anonymous ID</td>
-                            <td>Save progress without account</td>
-                            <td>Automatic</td>
-                        </tr>
-                        <tr>
-                            <td>Social login data</td>
-                            <td>Account creation</td>
-                            <td>Optional</td>
-                        </tr>
-                        <tr>
-                            <td>Profile (name, photo)</td>
-                            <td>Display to other players</td>
-                            <td>You provide</td>
-                        </tr>
-                        <tr>
-                            <td>Game statistics</td>
-                            <td>Track your progress</td>
-                            <td>Automatic</td>
-                        </tr>
-                        <tr>
-                            <td>Friends & invitations</td>
-                            <td>Social features</td>
-                            <td>You initiate</td>
-                        </tr>
-                        <tr>
-                            <td>Leaderboard scores</td>
-                            <td>Rankings</td>
-                            <td>Optional</td>
-                        </tr>
-                        <tr>
-                            <td>Crash reports</td>
-                            <td>Fix bugs</td>
-                            <td>Automatic</td>
-                        </tr>
-                        <tr>
-                            <td>Analytics</td>
-                            <td>Improve app</td>
-                            <td>Automatic</td>
-                        </tr>
-                    </tbody>
-                </table>
-            </div>
         </div>
     </main>
 
